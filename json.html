@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+    <body>
+   <h2>converting js into json and vica versa </h2>    <p id = result></p>
+<script>
+var myObj = {name: "John", age: 30, city: "New York"};
+var myJSON = JSON.stringify(myObj);//convert to JSON string
+var myObj2 = JSON.parse(myJSON);//convert back to JS object
+document.getElementById("result").innerHTML = myObj2.name;
+</script>
+    </body>
+</html>
